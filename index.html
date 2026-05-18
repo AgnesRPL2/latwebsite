@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ELITE ACADEMY | Performance Driven Education</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Archivo+Narrow:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#f2f0f2",
+                    "primary": "#000000",
+                    "tertiary": "#000000",
+                    "on-secondary-container": "#004981",
+                    "secondary": "#1f609f",
+                    "surface-dim": "#dbd9dc",
+                    "on-surface-variant": "#444748",
+                    "outline": "#747878",
+                    "surface-variant": "#e3e2e4",
+                    "surface": "#faf9fb",
+                    "on-surface": "#1b1c1d",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#400200",
+                    "secondary-fixed": "#d2e4ff",
+                    "error-container": "#ffdad6",
+                    "inverse-surface": "#303032",
+                    "surface-container-low": "#f5f3f5",
+                    "surface-container-high": "#e9e8ea",
+                    "on-primary": "#ffffff",
+                    "primary-fixed": "#e5e2e1",
+                    "on-secondary-fixed": "#001c38",
+                    "on-tertiary-container": "#ef472f",
+                    "surface-bright": "#faf9fb",
+                    "inverse-primary": "#c8c6c5",
+                    "primary-container": "#1c1b1b",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed-variant": "#004880",
+                    "surface-container-highest": "#e3e2e4",
+                    "secondary-fixed-dim": "#a1c9ff",
+                    "on-tertiary-fixed": "#400200",
+                    "secondary-container": "#82b9fe",
+                    "tertiary-fixed": "#ffdad4",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "tertiary-fixed-dim": "#ffb4a7",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#5f5e5e",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c4c7c7",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-background": "#1b1c1d",
+                    "background": "#faf9fb",
+                    "on-primary-container": "#858383",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#910b00",
+                    "surface-container": "#efedef"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-desktop": "48px",
+                    "margin-mobile": "20px",
+                    "nav-height": "96px",
+                    "max-width": "1440px"
+            },
+            "fontFamily": {
+                    "section-heading": ["Inter", "sans-serif"],
+                    "label-caps": ["Inter", "sans-serif"],
+                    "feature-title": ["Inter", "sans-serif"],
+                    "display-hero-mobile": ["Archivo Narrow", "sans-serif"],
+                    "display-hero": ["Archivo Narrow", "sans-serif"],
+                    "body-ui": ["Inter", "sans-serif"]
+            },
+            "fontSize": {
+                    "section-heading": ["24px", {"lineHeight": "28.8px", "fontWeight": "500"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "feature-title": ["20px", {"lineHeight": "24px", "fontWeight": "500"}],
+                    "display-hero-mobile": ["48px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "display-hero": ["76px", {"lineHeight": "68.4px", "letterSpacing": "-0.04em", "fontWeight": "600"}],
+                    "body-ui": ["16px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+        .transition-nike { transition: all 200ms cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+        .hero-gradient { background: linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0) 100%); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar (Shared Component) -->
+<header class="bg-surface dark:bg-surface h-[96px] fixed top-0 w-full z-50 border-b border-outline-variant dark:border-outline">
+<nav class="flex justify-between items-center w-full px-margin-desktop max-w-max-width mx-auto h-full">
+<div class="font-display-hero text-section-heading font-black tracking-tighter text-primary dark:text-on-surface">
+                ELITE ACADEMY
+            </div>
+<div class="hidden md:flex gap-8 items-center h-full">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-primary dark:hover:text-on-surface transition-colors" href="#">Academics</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-primary dark:hover:text-on-surface transition-colors" href="#">Athletics</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-primary dark:hover:text-on-surface transition-colors" href="#">Admissions</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-primary dark:hover:text-on-surface transition-colors" href="#">Student Life</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-on-primary font-body-ui text-body-ui font-medium px-8 py-[10px] rounded-full hover:opacity-80 transition-nike active:scale-95">
+                    Apply Now
+                </button>
+</div>
+</nav>
+</header>
+<main class="mt-[96px]">
+<!-- Hero Section -->
+<section class="relative w-full h-[870px] overflow-hidden bg-primary">
+<img alt="Elite Academy Campus" class="absolute inset-0 w-full h-full object-cover" data-alt="A wide cinematic shot of a majestic, modern university campus at dusk. The architecture is a blend of brutalist concrete and large glass panels, glowing with warm internal lights. The sky is a deep twilight purple and blue. High-contrast lighting emphasizes the clean lines and aggressive geometric shapes of the school buildings, creating an atmosphere of academic rigor and institutional power." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY4gH8i8DOidYjtLFg7W_mfpy103VVPWNMc94Sq0OMmznKieBo6gOWk-txGX8MJdr-I_Z1D6_wuxhEadvkgQkyHwgjUAIwtTyi7GRiXdHh6kCf2oEHpWNmCiR8gWpg4BmKOIXa6icyollcQYawDQiCblo_V2V6uG2le6lfYOsmBznz1Ob-PEbiqfjkFz55hByi9rWL3CG6324UwdL5BdfGBcFR5XgbE73bdZbj2HiCzk828UweWuwI76BsFM7MW6B4Ptckl7xOYjO8"/>
+<div class="absolute inset-0 hero-gradient"></div>
+<div class="relative h-full max-w-max-width mx-auto px-margin-desktop flex flex-col justify-center items-start">
+<h1 class="font-display-hero text-display-hero-mobile md:text-display-hero text-white mb-8 max-w-4xl uppercase">
+                    EMPOWERING<br/>FUTURE LEADERS.
+                </h1>
+<button class="bg-white text-primary font-body-ui text-body-ui font-medium px-10 h-[46px] rounded-full hover:bg-surface-variant transition-nike active:scale-95">
+                    Enroll Now
+                </button>
+</div>
+</section>
+<!-- Feature Grid Section -->
+<section class="py-20 md:py-32 bg-white">
+<div class="max-w-max-width mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="group border border-outline-variant p-10 rounded-none bg-white transition-nike hover:-translate-y-2 hover:shadow-[0px_10px_30px_rgba(0,0,0,0.08)] cursor-pointer">
+<div class="mb-8">
+<span class="material-symbols-outlined text-4xl text-primary" data-weight="fill">school</span>
+</div>
+<h3 class="font-feature-title text-feature-title text-primary uppercase mb-4 tracking-tight">Academic Excellence</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Uncompromising standards in global curriculum. We prepare students for the world's most prestigious institutions through rigorous intellectual development.</p>
+</div>
+<!-- Card 2 -->
+<div class="group border border-outline-variant p-10 rounded-none bg-white transition-nike hover:-translate-y-2 hover:shadow-[0px_10px_30px_rgba(0,0,0,0.08)] cursor-pointer">
+<div class="mb-8">
+<span class="material-symbols-outlined text-4xl text-primary" data-weight="fill">fitness_center</span>
+</div>
+<h3 class="font-feature-title text-feature-title text-primary uppercase mb-4 tracking-tight">Athletic Heritage</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Built on a legacy of champions. Our state-of-the-art facilities and elite coaching staff turn potential into performance on and off the field.</p>
+</div>
+<!-- Card 3 -->
+<div class="group border border-outline-variant p-10 rounded-none bg-white transition-nike hover:-translate-y-2 hover:shadow-[0px_10px_30px_rgba(0,0,0,0.08)] cursor-pointer">
+<div class="mb-8">
+<span class="material-symbols-outlined text-4xl text-primary" data-weight="fill">biotech</span>
+</div>
+<h3 class="font-feature-title text-feature-title text-primary uppercase mb-4 tracking-tight">Innovative Tech</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Tomorrow's tools, today. Integrated STEAM labs and AI-driven research centers empower students to solve the complex challenges of the future.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- News & Events Section -->
+<section class="py-20 md:py-32 bg-surface">
+<div class="max-w-max-width mx-auto px-margin-desktop">
+<div class="flex justify-between items-end mb-12">
+<h2 class="font-display-hero text-4xl md:text-5xl text-primary uppercase tracking-tighter">LATEST UPDATES</h2>
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1 hover:opacity-70 transition-nike" href="#">View All News</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- News Card 1 -->
+<div class="group cursor-pointer">
+<div class="overflow-hidden mb-6 aspect-[4/5]">
+<img alt="Graduation news" class="w-full h-full object-cover transition-nike group-hover:scale-[1.02]" data-alt="A sharp, high-key photograph of a diverse group of students in sleek graduation gowns, walking confidently toward a bright horizon. The lighting is direct and professional, with high contrast between deep blacks and brilliant whites. The composition is dynamic, emphasizing forward motion and student achievement in a modern, academic setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuApcvPtoU-pPrN8x3_ihRoZIgNWOUMM8daIsCjxHrHBa81RIHiB2H-wpzZNBLq-R0RPw3hqj7DPB6ND5nOWHQbIwuUbJX91lIDHgo6Wb_Shd7l99s92VsAqV6lMCB4uJINYLN0hCMwFbafCBEkZ4iTVOaVUzYj_liNGwiYkwy3dkn-TDPM7di_dfFCNiaDhi4pz2Nxl0U2BoXXwMu7wETpWdQzEpWXab7EYktQ3bXA8opLYQokCN9YNXgRAPotlbuxzxdAr9u1Ual4K"/>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant block mb-2">OCT 24, 2024</span>
+<h4 class="font-section-heading text-section-heading text-primary leading-tight hover:underline">Global Scholars Program Expansion Announced</h4>
+</div>
+<!-- News Card 2 -->
+<div class="group cursor-pointer">
+<div class="overflow-hidden mb-6 aspect-[4/5]">
+<img alt="Sports event" class="w-full h-full object-cover transition-nike group-hover:scale-[1.02]" data-alt="An action-packed sports photography shot of a track athlete in a stark black uniform sprinting on a bright red track. The background is a minimalist, blurred sports stadium under bright midday sun. High shutter speed captures frozen beads of sweat and intense focus. The aesthetic is clean, athletic, and performance-driven, focusing on peak human achievement." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJhYJByR21m4qHHsTlopQAS8Y_hf8VupfkagmWyrZWLTgXH0wHVqCT7eUNeC3QFmWND91UtboieQ90N5yHTdWrH-m48obpbfgNIm1MHH_Vc_WF_8GedLpeh_zGnY-r-nNuv_UZeN69NEOzsEa5BW7bNj2OGs3JgJ4wYzOymVrt4w7TTR5DFUN7LIrsrSBn8OXe7DDbdoux1_l8gmBPUs2Fneb0kJGpCLJVJpnHMAyShFhrAb4QbzjbGdtmHNfD4cNS483FnWOFIuhi"/>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant block mb-2">OCT 20, 2024</span>
+<h4 class="font-section-heading text-section-heading text-primary leading-tight hover:underline">State Championship: Track &amp; Field Finals</h4>
+</div>
+<!-- News Card 3 -->
+<div class="group cursor-pointer">
+<div class="overflow-hidden mb-6 aspect-[4/5]">
+<img alt="Technology lab" class="w-top h-full object-cover transition-nike group-hover:scale-[1.02]" data-alt="A minimalist laboratory scene with white surfaces and high-tech equipment. A student is working with a robotic arm in a brightly lit, clean environment. The lighting is cool and surgical, highlighting silver and black metallic textures. The overall mood is futuristic, professional, and focused on technological innovation and precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhl92Qen0DUqzqtdY12fdV1mn6QkYdKIJ2a2sbMcsU9Oolj9SXdOmp3cgT5dQTMIjmF4MiuinkPLnHbYz4lylPH-WPlE-HTc2cgUlnGZ9KGbNpgofuco4h69DM7RUauO6FqL23EAu_8JOLBXL5gCGIOV3eLm_Os00hmXySl7iONu5e4lv8cfJpKv8Ek01npT3NT6xshVemUwtB6zOc2fkmKVNMHe43UUsKhSr93rk8KJiLYlJt9pZCU24HS69l2tFTtefIn2-JqQRk"/>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant block mb-2">OCT 15, 2024</span>
+<h4 class="font-section-heading text-section-heading text-primary leading-tight hover:underline">Robotics Team Wins National Innovation Award</h4>
+</div>
+<!-- News Card 4 -->
+<div class="group cursor-pointer">
+<div class="overflow-hidden mb-6 aspect-[4/5]">
+<img alt="Student collaboration" class="w-full h-full object-cover transition-nike group-hover:scale-[1.02]" data-alt="A high-contrast black and white photograph of students collaborating around a large wooden table in a minimalist library. Large windows provide dramatic natural light and deep shadows. The composition is clean and focused, highlighting the intensity and discipline of the collaborative learning process. The aesthetic is sophisticated and institutional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqP4zhVyK-6y0ETDkgHUpdIa-k2MDyk2uyMaJqkjGb7AVrTUajp9oigodz4H9St5aAKxmW8K03GjyOiy-CAT0ssQcCmkNKtv7TxM5Z43iB1jfXXH5xKVO6pw_SIjV1QGFcTliXClSlpB8ECbMn7e2Bbrz4IPgkrC37p2Vo3QKeh09sZkAgxY2cuq641rRlH9w_WH2M0ZDL8Jc6cHxTzscLtgydt0rv-dWmkJycLn9hislYxKGcPXm8IywKTVleeMo4EQnZVSSHwKxY"/>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant block mb-2">OCT 12, 2024</span>
+<h4 class="font-section-heading text-section-heading text-primary leading-tight hover:underline">New Campus Arts Center Design Unveiled</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 bg-primary text-white">
+<div class="max-w-max-width mx-auto px-margin-desktop text-left">
+<h2 class="font-display-hero text-5xl md:text-7xl uppercase mb-10 tracking-tighter">THE JOURNEY STARTS HERE.</h2>
+<div class="flex flex-wrap gap-6">
+<button class="bg-white text-primary font-body-ui text-body-ui font-semibold px-12 h-[46px] rounded-full hover:bg-surface-variant transition-nike active:scale-95">
+                        Apply Now
+                    </button>
+<button class="bg-transparent border-2 border-white text-white font-body-ui text-body-ui font-semibold px-12 h-[46px] rounded-full hover:bg-white hover:text-primary transition-nike active:scale-95">
+                        Visit Campus
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter py-20 px-margin-desktop max-w-max-width mx-auto">
+<div class="md:col-span-1">
+<div class="font-display-hero text-section-heading font-bold text-on-primary mb-8">
+                    ELITE ACADEMY
+                </div>
+<p class="font-body-ui text-body-ui opacity-70 max-w-xs">
+                    Pushing the boundaries of education. Performance driven, student focused, future oriented.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-label-caps text-label-caps text-on-primary uppercase mb-2">Institutional</h5>
+<a class="font-body-ui text-body-ui text-on-primary-container opacity-70 hover:opacity-100 hover:text-tertiary-fixed-dim transition-nike" href="#">Privacy Policy</a>
+<a class="font-body-ui text-body-ui text-on-primary-container opacity-70 hover:opacity-100 hover:text-tertiary-fixed-dim transition-nike" href="#">Terms of Service</a>
+<a class="font-body-ui text-body-ui text-on-primary-container opacity-70 hover:opacity-100 hover:text-tertiary-fixed-dim transition-nike" href="#">Campus Map</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-label-caps text-label-caps text-on-primary uppercase mb-2">Connect</h5>
+<a class="font-body-ui text-body-ui text-on-primary-container opacity-70 hover:opacity-100 hover:text-tertiary-fixed-dim transition-nike" href="#">Contact Us</a>
+<a class="font-body-ui text-body-ui text-on-primary-container opacity-70 hover:opacity-100 hover:text-tertiary-fixed-dim transition-nike" href="#">Athletic Dept</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-label-caps text-label-caps text-on-primary uppercase mb-2">Follow Us</h5>
+<div class="flex gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:opacity-70">public</span>
+<span class="material-symbols-outlined cursor-pointer hover:opacity-70">sports_basketball</span>
+<span class="material-symbols-outlined cursor-pointer hover:opacity-70">camera_alt</span>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10 py-10 px-margin-desktop max-w-max-width mx-auto">
+<p class="font-label-caps text-label-caps text-on-primary opacity-50 uppercase tracking-widest text-center md:text-left">
+                © 2024 ELITE ACADEMY. ALL RIGHTS RESERVED. PERFORMANCE DRIVEN EDUCATION.
+            </p>
+</div>
+</footer>
+</body></html>
